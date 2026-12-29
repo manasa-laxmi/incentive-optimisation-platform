@@ -26,7 +26,7 @@ flowchart LR
 
 ## Results on 40,008 customers the models never saw
 
-The model, costs and six questions were written down in [FINAL_TEST_PLAN.md](FINAL_TEST_PLAN.md) first. All six answers were yes.
+The model, costs and six questions were written down in [FINAL_TEST_PLAN.md](docs/FINAL_TEST_PLAN.md) first. All six answers were yes.
 
 | Plan, with ₹10 cashback | Extra purchases per 1,000 customers | Profit per 1,000 customers |
 |---|---|---|
@@ -49,7 +49,7 @@ The plan's lead over the best simple rule is ₹406 (108 to 705). Without age an
 
 ## Does it work anywhere else?
 
-The same models, with the same settings, were tested on a second experiment: 64,000 customers of a clothing shop who were sent a men's email, a women's email or none. The questions and the expected answers were written first, in [SECOND_TEST_PLAN.md](SECOND_TEST_PLAN.md).
+The same models, with the same settings, were tested on a second experiment: 64,000 customers of a clothing shop who were sent a men's email, a women's email or none. The questions and the expected answers were written first, in [SECOND_TEST_PLAN.md](docs/SECOND_TEST_PLAN.md).
 
 - **Women's email:** the model ranks customers better than chance. A simple rule, past buyers of women's items first, does as well.
 - **Men's email:** almost everyone reacts alike, so there was nothing clear to target.
